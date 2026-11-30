@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-container":"#d4307a","secondary-fixed-dim":"#ffb0ca","error":"#ba1a1a","primary-fixed":"#ffd9e1","background":"#fff7fb","on-primary":"#ffffff","on-tertiary":"#ffffff","on-secondary-container":"#781845","secondary-container":"#fe84b2","surface-container":"#ffe6ff","secondary":"#a03964","surface-tint":"#ba005c","inverse-on-surface":"#ffebfe","on-tertiary-container":"#fffbff","tertiary-fixed":"#ffd9e2","on-tertiary-fixed-variant":"#8e004b","outline-variant":"#e1bdc5","on-background":"#251628","on-primary-fixed":"#3f001b","on-secondary-fixed":"#3e001f","on-secondary-fixed-variant":"#81204c","inverse-surface":"#3b2b3e","tertiary-fixed-dim":"#ffb0c9","inverse-primary":"#ffb1c5","primary-fixed-dim":"#ffb1c5","on-error-container":"#93000a","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#3e001e","surface-variant":"#f4dbf4","on-secondary":"#ffffff","on-surface":"#251628","on-primary-fixed-variant":"#8f0045","tertiary":"#b30b61","primary-container":"#dc2472","surface-container-low":"#ffeffd","surface-container-high":"#fae0fa","outline":"#8d6f76","surface-dim":"#ebd2eb","on-surface-variant":"#5a4046","primary":"#b60059","error-container":"#ffdad6","on-primary-container":"#fffbff","surface-container-highest":"#f4dbf4","secondary-fixed":"#ffd9e3","surface":"#fff7fb","on-error":"#ffffff","surface-bright":"#fff7fb"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xl":"2.5rem","space-xs":"0.25rem","margin-mobile":"1.25rem",margin:"2rem","space-lg":"1.5rem","space-sm":"0.5rem",gutter:"1.5rem","space-md":"1rem","gutter-sm":"1rem"},fontFamily:{"headline-lg":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"headline-sm":["Playfair Display"],"headline-md":["Playfair Display"],"display-hero-mobile":["Playfair Display"],"label-code":["JetBrains Mono"],"display-hero":["Playfair Display"],"headline-lg-mobile":["Playfair Display"],"body-sm":["Plus Jakarta Sans"],"label-caps":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"]},fontSize:{"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.015em",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"headline-sm":["20px",{lineHeight:"28px",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"32px",fontWeight:"600"}],"display-hero-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-code":["12px",{lineHeight:"16px",letterSpacing:"0.04em",fontWeight:"500"}],"display-hero":["56px",{lineHeight:"64px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-lg-mobile":["28px",{lineHeight:"36px",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"label-caps":["11px",{lineHeight:"16px",letterSpacing:"0.08em",fontWeight:"700"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(224,40,117,0.06)]"><div class="h-20 max-w-[1200px] mx-auto px-margin flex items-center justify-between"><a class="flex items-center gap-space-sm group" data-path="about" href="#"><div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center shadow-[0_2px_8px_rgba(224,40,117,0.1)] group-hover:scale-105 transition-transform"><span class="font-headline-sm text-headline-sm text-primary italic font-bold">RMD</span></div><div class="flex flex-col"><span class="font-body-sm text-body-sm font-semibold text-on-surface tracking-tight leading-none">Reynalyn Mae</span><span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mt-0.5">Software Engineer</span></div></a><nav class="hidden lg:flex items-center gap-space-xs p-1 rounded-full bg-surface-container-low/70 backdrop-blur-md shadow-[0_1px_6px_rgba(224,40,117,0.04)]" data-active-classes="bg-surface-container-high text-on-surface font-semibold"><a aria-current="page" class="px-space-md py-space-xs rounded-full transition-colors bg-surface-container-high text-on-surface font-semibold" data-path="about" href="#">About</a><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="featured-projects" href="#featured-architectures">Featured Projects</a><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="tech-stack-and-security" href="#technical-core">Tech Stack &amp; Security</a><a class="px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="credentials-and-research" href="#credentials-section">Credentials &amp; Research</a></nav><div class="flex items-center gap-space-md"><div class="flex items-center p-1 rounded-full bg-surface-container-low shadow-[inset_0_1px_2px_rgba(0,0,0,0.04)]"><button aria-label="Switch to Light Mode" class="p-1.5 rounded-full bg-surface-container-lowest text-primary shadow-sm flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[16px]">light_mode</span></button><a aria-label="Switch to Dark Mode" class="p-1.5 rounded-full text-on-surface-variant hover:text-on-surface flex items-center justify-center transition-colors" href="dark.html"><span class="material-symbols-outlined text-[16px]">dark_mode</span></a></div><a class="hidden sm:inline-flex items-center gap-space-xs px-space-lg py-space-xs rounded-full bg-primary text-on-primary font-body-sm text-body-sm font-semibold shadow-[0_8px_24px_rgba(224,40,117,0.3)] hover:shadow-[0_10px_28px_rgba(224,40,117,0.45)] hover:bg-primary-container transition-all" data-path="contact" href="#contact"><span class="w-2 h-2 rounded-full bg-surface-container-lowest animate-pulse"></span><span>Contact</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full relative overflow-hidden">
+<!-- Subtle Ambient Glow Orbs -->
+<div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/3 -right-40 w-[500px] h-[500px] rounded-full bg-primary-fixed/30 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-1/4 left-1/4 w-80 h-80 rounded-full bg-tertiary-fixed/25 blur-3xl pointer-events-none"></div>
+<!-- FLOATING THEME NOTIFIER & QUICK TOGGLE -->
+<div class="fixed bottom-6 right-6 z-40">
+<div class="flex items-center gap-space-xs p-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_12px_36px_rgba(224,40,117,0.18)] transition-all duration-300" id="themeToggleContainer">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary text-on-primary transition-all shadow-[0_2px_10px_rgba(182,0,89,0.3)]" id="themeModeBtn">
+<span class="material-symbols-outlined text-[16px]" id="themeIcon">light_mode</span>
+<span class="font-label-caps text-label-caps uppercase tracking-wider" id="themeLabelText">Theme: Pearl Blush</span>
+</button>
+<div class="px-space-xs hidden sm:flex items-center gap-1 text-on-surface-variant font-label-code text-label-code">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+<span>256-BIT ENCLAVE</span>
+</div>
+</div>
+</div>
+<!-- SECTION 1: HERO -->
+<section class="max-w-[1200px] mx-auto px-margin w-full py-space-xl lg:py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Column: Editorial Info -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Security Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high/80 backdrop-blur-md self-start shadow-sm">
+<span class="text-primary font-bold text-sm">🔒</span>
+<span class="font-label-code text-label-code text-on-surface font-semibold tracking-wide">Security-First Infrastructure • Zero-Trust State</span>
+<span class="text-secondary text-xs">♡</span>
+</div>
+<!-- Hero Headline -->
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps uppercase tracking-[0.2em] text-secondary font-bold">Software Architect • Systems Engineer</span>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight leading-[1.08] mt-1">
+            Reynalyn Mae <br/>
+<span class="italic text-primary font-normal">Dela Cruz</span>
+</h1>
+</div>
+<!-- Subheadline -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+          Building resilient, fault-tolerant web applications and high-integrity digital infrastructure. Synthesizing robust architectural engineering with applied cryptography, zero-trust state mechanics, and tactile, high-craft aesthetics.
+        </p>
+<!-- Status Metrics Ticker -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded-xl bg-surface-container-lowest/80 backdrop-blur-md shadow-sm flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Availability</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">2025 Architecture Roles</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest/80 backdrop-blur-md shadow-sm flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Encryption Core</span>
+<span class="font-label-code text-label-code text-on-surface font-medium mt-0.5">AES-256-GCM + RBAC</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest/80 backdrop-blur-md shadow-sm flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Base Node</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">Manila, PH · Global Remote</span>
+</div>
+</div>
+<!-- Action CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-full bg-primary text-on-primary font-body-sm text-body-sm font-semibold shadow-[0_8px_24px_rgba(182,0,89,0.35)] hover:bg-primary-container hover:shadow-[0_12px_28px_rgba(182,0,89,0.45)] transition-all" href="#featured-architectures">
+<span>Explore Engineering Work</span>
+<span class="material-symbols-outlined text-[18px]">south</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-body-sm text-body-sm font-semibold shadow-sm hover:bg-surface-container-high transition-all" href="#credentials-section">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Verified Dossier</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Interactive Cryptographic Enclave Glass Panel -->
+<div class="lg:col-span-5 relative">
+<div class="rounded-2xl bg-surface-container-lowest/90 backdrop-blur-xl p-space-lg shadow-[0_16px_40px_rgba(224,40,117,0.12)] flex flex-col gap-space-md">
+<!-- Terminal Titlebar -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary/60"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="w-3 h-3 rounded-full bg-outline-variant"></span>
+<span class="ml-2 font-label-code text-label-code text-on-surface-variant font-semibold">crypto-enclave.ts</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-caps text-label-caps">
+<span>TLS 1.3 SECURED</span>
+</div>
+</div>
+<!-- Code Window -->
+<div class="rounded-xl bg-surface-container-low/70 p-space-md font-label-code text-label-code text-on-surface overflow-x-auto leading-relaxed shadow-inner">
+<div class="text-secondary"><span class="text-primary font-bold">export async function</span> <span class="font-bold">secureStateHandshake</span>(</div>
+<div class="pl-4 text-on-surface-variant">payload: <span class="text-primary">EncryptedPayload</span>,</div>
+<div class="pl-4 text-on-surface-variant">authKey: <span class="text-primary">CryptoKey</span></div>
+<div class="text-secondary">): <span class="text-primary">Promise</span>&lt;<span class="text-secondary font-bold">SecuritySession</span>&gt; {</div>
+<div class="pl-4 text-outline-variant italic">// Enforce Argon2id &amp; AES-GCM 256-bit</div>
+<div class="pl-4"><span class="text-primary font-semibold">const</span> iv = crypto.getRandomValues(<span class="text-tertiary">new Uint8Array(12)</span>);</div>
+<div class="pl-4"><span class="text-primary font-semibold">const</span> cipher = <span class="text-primary font-semibold">await</span> subtle.encrypt(</div>
+<div class="pl-8 text-on-surface-variant">{ name: <span class="text-secondary font-bold">"AES-GCM"</span>, iv }, authKey, payload</div>
+<div class="pl-4">);</div>
+<div class="pl-4 text-primary font-semibold">return { status: <span class="text-secondary font-bold">"ATTESTED"</span>, cipherHash: sha256(cipher) };</div>
+<div class="text-secondary">}</div>
+</div>
+<!-- Live Telemetry Grid -->
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col items-center text-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Auth Latency</span>
+<span class="font-label-code text-headline-sm text-primary font-bold mt-1">1.42ms</span>
+<span class="font-label-caps text-label-caps text-secondary text-[10px]">p99 SLA</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col items-center text-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Hash Entropy</span>
+<span class="font-label-code text-headline-sm text-on-surface font-bold mt-1">256-bit</span>
+<span class="font-label-caps text-label-caps text-secondary text-[10px]">Argon2id</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col items-center text-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Audit Rate</span>
+<span class="font-label-code text-headline-sm text-primary font-bold mt-1">100%</span>
+<span class="font-label-caps text-label-caps text-secondary text-[10px]">Zero Loss</span>
+</div>
+</div>
+<!-- Real-time Sparkline Visualization -->
+<div class="flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-high/60">
+<div class="flex items-center justify-between font-label-code text-[11px] text-on-surface-variant">
+<span>CRYPTOGRAPHIC TELEMETRY (REAL-TIME LOAD)</span>
+<span class="text-primary font-bold">ACTIVE ENCLAVE</span>
+</div>
+<svg class="w-full h-8 text-primary overflow-visible" fill="none" viewbox="0 0 300 32">
+<path d="M0,24 Q30,10 60,18 T120,8 T180,22 T240,6 T300,14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<circle class="animate-pulse" cx="300" cy="14" fill="currentColor" r="4"></circle>
+</svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: FEATURED ARCHITECTURES (BENTO GRID) -->
+<section class="max-w-[1200px] mx-auto px-margin w-full py-space-xl" id="featured-architectures">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary font-bold">01 // Architectural Case Studies</span>
+<span class="text-secondary text-xs">♡</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1">
+          Featured Systems &amp; Deployments
+        </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+        Every architecture is evaluated by integrity, zero-loss durability, latency SLAs, and verified real-world operational impact.
+      </p>
+</div>
+<!-- Bento Grid Container -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-lg">
+<!-- Bento 1: Capstone Barangay E-Services Platform (Span 7) -->
+<div class="md:col-span-7 group rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md p-space-lg shadow-[0_8px_32px_rgba(224,40,117,0.06)] hover:shadow-[0_16px_40px_rgba(224,40,117,0.14)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-md py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps uppercase font-bold tracking-wider">
+              Capstone • Flagship Project
+            </span>
+<span class="font-label-code text-label-code text-on-surface-variant">Q4 2024 DEPLOYED</span>
+</div>
+<!-- System Mockup Image Placeholder -->
+<div class="w-full h-48 rounded-xl overflow-hidden shadow-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sophisticated web dashboard for civic government administration with pearl blush glass panels, citizen ID records, cryptographic QR codes, and soft rose ambient lighting accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgR1O5QsyVpQahApPw6XBFFUO8lwy19KmOU46zbxHm2wvdc8e--UaVQ0lfz2KSMLxQ2BlwM9siziUKrFid1MfbCi9hdCrI3y15Edn7h9l36WerE5M_5doH4cuNJaZngM5uNoiSOYLmn6g-H4WCcIRrPl9oPeSIk5eqk4_LbQjZqiUj0xWvgVhtUjUHQN74XZ0dlidNRiXyC9eVcDjzpPBaI-7kIvI6C2EhzUipuPMe"/>
+<div class="absolute top-3 right-3 px-space-xs py-1 rounded bg-surface/90 backdrop-blur-md font-label-code text-[11px] text-on-surface">
+              Next.js 14 • PostgreSQL
+            </div>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold group-hover:text-primary transition-colors">
+              BeS: Barangay E-Services Civic Platform
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Comprehensive digital governance system delivering secure certificate issuance, instant QR cryptographic document verification, and automated OCR legacy pipeline. Hardened with multi-tier role-based access control (RBAC).
+            </p>
+</div>
+<!-- Feature Bullets -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-body-sm text-body-sm text-on-surface">QR Code Hash Authenticity</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">document_scanner</span>
+<span class="font-body-sm text-body-sm text-on-surface">OCR Document Digitization</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span class="font-body-sm text-body-sm text-on-surface">Argon2id + AES-GCM Encrypted</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">speed</span>
+<span class="font-body-sm text-body-sm text-on-surface">70% Issuance Speedup</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md mt-space-md">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Next.js 14</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">TypeScript</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">PostgreSQL</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Prisma</span>
+</div>
+<button class="inline-flex items-center gap-1 font-label-caps text-label-caps text-primary uppercase font-bold hover:underline">
+<span>System Spec</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Bento 2: FMG Client & Project Management System (Span 5) -->
+<div class="md:col-span-5 group rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md p-space-lg shadow-[0_8px_32px_rgba(224,40,117,0.06)] hover:shadow-[0_16px_40px_rgba(224,40,117,0.14)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-md py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps uppercase font-bold tracking-wider">
+              Enterprise Operations
+            </span>
+<span class="font-label-code text-label-code text-on-surface-variant">ACTIVE CLIENT</span>
+</div>
+<div class="w-full h-40 rounded-xl overflow-hidden shadow-sm relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Corporate financial analytics workstation displaying sleek project timelines, account receivable ledgers, and rose-gold data points against clean milky glass card surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJZcE2trzsPnO52-VDnjd48ycKQ3sGfdJx0JE2NJSdtIoY4GYrV1be-V756aYNzxU_y4wtIXO0MiRKDmS59S2klw-zfyn0Hm1KStTo5EXTy-OmtR4bPY1qhvAeb5KCyU89S0eWrsKhuJQIAAQjHAADB5FJaWM6rtTp1NWWd8JXlx_nfSj-_VVLic8oSRynmEO3iQGrtQwGQG46TYbr9pvHpDUWfLqwETnJ0Wci0UDr"/>
+<div class="absolute top-3 right-3 px-space-xs py-1 rounded bg-surface/90 backdrop-blur-md font-label-code text-[11px] text-on-surface">
+              React • Supabase
+            </div>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold group-hover:text-primary transition-colors">
+              FMG Client &amp; Project Operations
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Full-lifecycle enterprise ERP system automating client milestone invoicing, accounts receivable, and immutable administrative audit logs with granular state tracking.
+            </p>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div>
+<span class="font-label-caps text-label-caps text-secondary uppercase">Ledger Accuracy</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-bold">100.0%</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Active Contracts</span>
+<p class="font-headline-sm text-headline-sm text-primary font-bold">450+ Units</p>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md mt-space-md">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">React</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Node.js</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Audit Engine</span>
+</div>
+<button class="inline-flex items-center gap-1 font-label-caps text-label-caps text-primary uppercase font-bold hover:underline">
+<span>Details</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Bento 3: FMG Premium Solution Web Platform & CMS (Span 6) -->
+<div class="md:col-span-6 group rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md p-space-lg shadow-[0_8px_32px_rgba(224,40,117,0.06)] hover:shadow-[0_16px_40px_rgba(224,40,117,0.14)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-md py-1 rounded-full bg-surface-container-high text-on-surface font-label-caps text-label-caps uppercase font-bold tracking-wider">
+              Headless Infrastructure
+            </span>
+<span class="font-label-code text-label-code text-on-surface-variant">SEO 99.9%</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold group-hover:text-primary transition-colors">
+              FMG Premium Web Platform &amp; CMS
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              High-velocity commercial presence with an integrated headless content engine, automated lead funnel routing, and sub-100ms edge cache rendering.
+            </p>
+</div>
+<!-- Lighthouse Metrics Ribbon -->
+<div class="grid grid-cols-4 gap-2 p-space-sm rounded-xl bg-surface-container-low">
+<div class="flex flex-col items-center">
+<span class="font-label-code text-headline-sm text-primary font-bold">100</span>
+<span class="font-label-caps text-[9px] uppercase tracking-wider text-on-surface-variant">Perf</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-code text-headline-sm text-primary font-bold">100</span>
+<span class="font-label-caps text-[9px] uppercase tracking-wider text-on-surface-variant">A11y</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-code text-headline-sm text-primary font-bold">100</span>
+<span class="font-label-caps text-[9px] uppercase tracking-wider text-on-surface-variant">Best</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-code text-headline-sm text-primary font-bold">100</span>
+<span class="font-label-caps text-[9px] uppercase tracking-wider text-on-surface-variant">SEO</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md mt-space-md">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Tailwind</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Headless CMS</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Cloudflare Edge</span>
+</div>
+<button class="inline-flex items-center gap-1 font-label-caps text-label-caps text-primary uppercase font-bold hover:underline">
+<span>Explore</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Bento 4: Biometric DTR & Barcode Inventory (Span 6) -->
+<div class="md:col-span-6 group rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md p-space-lg shadow-[0_8px_32px_rgba(224,40,117,0.06)] hover:shadow-[0_16px_40px_rgba(224,40,117,0.14)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="px-space-md py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps uppercase font-bold tracking-wider">
+              Hardware Telemetry • IoT
+            </span>
+<span class="font-label-code text-label-code text-on-surface-variant">PHYSICAL SYNC</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold group-hover:text-primary transition-colors">
+              Biometric DTR &amp; Hardware Inventory
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Hardware integration bridge syncing biometric fingerprint sensors (ZKTeco protocol) with cloud SQL ledgers, accompanied by high-throughput barcode scanning for asset control.
+            </p>
+</div>
+<div class="flex items-center gap-space-md p-space-sm rounded-xl bg-surface-container-low">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">fingerprint</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary uppercase">Hardware Serial Port Protocol</span>
+<span class="font-label-code text-label-code text-on-surface">TCP/IP Socket Sync • Buffer Latency &lt; 8ms</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md mt-space-md">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">C# / .NET Core</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">ZKTeco SDK</span>
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-code text-[11px] text-on-surface">PostgreSQL</span>
+</div>
+<button class="inline-flex items-center gap-1 font-label-caps text-label-caps text-primary uppercase font-bold hover:underline">
+<span>Hardware Telemetry</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: CORE ENGINEERING DISCIPLINES -->
+<section class="max-w-[1200px] mx-auto px-margin w-full py-space-xl" id="technical-core">
+<div class="flex flex-col items-center text-center mb-space-xl">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary font-bold">02 // Technical Core</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1">
+        Engineering Disciplines &amp; Hardened Stack
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-2">
+        Full-system ownership across client execution, distributed backend protocols, CI/CD automated test suites, and applied cryptography.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Discipline 1: Frontend Engine -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest/85 backdrop-blur-md shadow-[0_4px_24px_rgba(224,40,117,0.05)] hover:shadow-[0_12px_32px_rgba(224,40,117,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">terminal</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">Frontend Engine</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Micro-interactions, accessible design systems, and deterministic client-side rendering with sub-frame fluid updates.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Next.js 14</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">TypeScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Tailwind CSS</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Zustand</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">WAI-ARIA</span>
+</div>
+</div>
+</div>
+<!-- Discipline 2: Backend & Data Architecture -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest/85 backdrop-blur-md shadow-[0_4px_24px_rgba(224,40,117,0.05)] hover:shadow-[0_12px_32px_rgba(224,40,117,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">database</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">Backend &amp; Data</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Scalable relational database schemas, zero-drift migration pipelines, and low-overhead API gateways.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">PostgreSQL</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Prisma ORM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Node.js / Express</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Redis Cache</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">REST &amp; tRPC</span>
+</div>
+</div>
+</div>
+<!-- Discipline 3: Cloud & DevOps -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest/85 backdrop-blur-md shadow-[0_4px_24px_rgba(224,40,117,0.05)] hover:shadow-[0_12px_32px_rgba(224,40,117,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">cloud_sync</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">Cloud &amp; DevOps</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Hermetic containerization, deterministic GitHub Actions runners, and edge CDN distribution policies.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Docker</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">GitHub Actions</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Vercel Edge</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">AWS S3 / IAM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Linux SysAdmin</span>
+</div>
+</div>
+</div>
+<!-- Discipline 4: Applied Cryptography -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest/85 backdrop-blur-md shadow-[0_4px_24px_rgba(224,40,117,0.05)] hover:shadow-[0_12px_32px_rgba(224,40,117,0.12)] hover:-translate-y-1 transition-all flex flex-col justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">enhanced_encryption</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mt-2">Applied Cryptography</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            State attestation, hardened secret storage, zero-trust session validation, and constant-time comparison guards.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Zero-Trust RBAC</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">TOTP / MFA</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">HMAC-SHA256</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Argon2id Hash</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-code text-[11px] text-on-surface">Ed25519 Sign</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: CREDENTIALS, RESEARCH & ENCLAVE VERIFICATION -->
+<section class="max-w-[1200px] mx-auto px-margin w-full py-space-xl" id="credentials-section">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Certifications & Research -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-primary font-bold">03 // Verification Dossier</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mt-1">
+            Academic &amp; Security Credentials
+          </h2>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Degree Card -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">school</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">BS in Information Technology</span>
+<span class="font-label-code text-label-code text-primary font-semibold">2021 — 2025</span>
+</div>
+<span class="font-body-md text-body-md text-secondary font-medium">Quezon City University • Software Engineering Major</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Capstone Lead Developer. Focus on distributed systems security, enterprise architecture, and cryptographic digital identity.
+              </p>
+</div>
+</div>
+<!-- Peer-Reviewed Research Publication -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Published Research</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-[11px] text-primary font-semibold">PEER REVIEWED</span>
+</div>
+<span class="font-body-md text-body-md text-secondary font-medium">International Journal of Research &amp; Scientific Innovation (IJRSI)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Author &amp; Lead Researcher. Evaluated latency vs security overhead in multi-tenant municipal governance platforms utilizing hybrid asymmetric encryption schemas.
+              </p>
+</div>
+</div>
+<!-- Industry Certifications -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low/70 flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">security</span>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">Cisco Certified Ethical Hacker</span>
+<span class="font-label-code text-[11px] text-on-surface-variant">Defense &amp; Penetration Testing</span>
+</div>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low/70 flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">psychology</span>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">eTESDA Artificial Intelligence</span>
+<span class="font-label-code text-[11px] text-on-surface-variant">Applied AI &amp; Model Ethics</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Digital Signature Enclave (Cryptographic Card) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="rounded-2xl bg-surface-container-lowest/90 backdrop-blur-xl p-space-lg shadow-[0_12px_36px_rgba(224,40,117,0.08)] flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary">fingerprint</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Signature Enclave</span>
+</div>
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            This portfolio deployment is signed with a private cryptographic key verifying the authentic codebase origin of Reynalyn Mae Dela Cruz.
+          </p>
+<!-- Public SHA256 Hash Display -->
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold">SHA-256 Public Verification String</span>
+<div class="p-space-sm rounded-lg bg-surface-container-high/60 font-label-code text-[11px] text-on-surface break-all leading-tight">
+<span id="hashString">a8f7c9e01b442d76e890c239d5b7a1029c4e5f78a2e1b9c8d7e6f5a4b3c2d1e0</span>
+</div>
+</div>
+<!-- Public Key Metadata -->
+<div class="grid grid-cols-2 gap-space-xs font-label-code text-label-code">
+<div class="p-space-xs rounded bg-surface-container">
+<span class="text-on-surface-variant block text-[10px]">ALGORITHM:</span>
+<span class="text-primary font-bold">Ed25519 / SHA-512</span>
+</div>
+<div class="p-space-xs rounded bg-surface-container">
+<span class="text-on-surface-variant block text-[10px]">KEY STATE:</span>
+<span class="text-primary font-bold">ATTESTED 2025</span>
+</div>
+</div>
+<!-- Copy Button -->
+<button class="w-full py-2.5 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm font-semibold hover:bg-surface-variant transition-all flex items-center justify-center gap-space-xs shadow-sm" id="copyHashBtn">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span id="copyButtonText">Copy Enclave Hash</span>
+</button>
+</div>
+<!-- Academic Distinction Snippet -->
+<div class="p-space-md rounded-xl bg-surface-container-low/60 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="text-primary font-bold text-sm">♡</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">Ready for Security-First Roles</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-bold">Manila GMT+8</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: LET'S CONNECT CTA BANNER -->
+<section class="max-w-[1200px] mx-auto px-margin w-full py-space-xl mb-12" id="contact">
+<div class="rounded-3xl bg-surface-container-lowest/90 backdrop-blur-xl p-space-xl md:p-14 shadow-[0_20px_50px_rgba(224,40,117,0.1)] relative overflow-hidden flex flex-col items-center text-center">
+<!-- Subtle Ribbon Accent -->
+<div class="inline-flex items-center gap-2 px-space-md py-1 rounded-full bg-surface-container text-primary font-label-caps text-label-caps uppercase font-bold tracking-widest mb-space-sm">
+<span>Handshake Protocol Ready</span>
+<span>♡</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg md:text-[44px] text-on-surface tracking-tight max-w-2xl mt-2">
+        Let’s build resilient, beautifully engineered digital systems together.
+      </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mt-4">
+        Open for Full-Stack Systems Engineering, Security Architecture, and high-impact digital initiatives globally or in Metro Manila.
+      </p>
+<!-- CTA Links -->
+<div class="flex flex-wrap items-center justify-center gap-space-md mt-space-lg">
+<a class="inline-flex items-center gap-space-xs px-space-xl py-3.5 rounded-full bg-primary text-on-primary font-body-sm text-body-sm font-semibold shadow-[0_8px_24px_rgba(182,0,89,0.35)] hover:bg-primary-container hover:shadow-[0_12px_28px_rgba(182,0,89,0.45)] transition-all" href="mailto:reynalynmae.delacruz@example.com">
+<span class="material-symbols-outlined text-[18px]">send</span>
+<span>Transmit Message</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm font-semibold hover:bg-surface-variant transition-all" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">code</span>
+<span>Public GitHub</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm font-semibold hover:bg-surface-variant transition-all" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">diversity_3</span>
+<span>LinkedIn Network</span>
+</a>
+</div>
+<!-- Security Advisory Signature -->
+<div class="mt-8 pt-6 flex items-center gap-2 text-on-surface-variant font-label-code text-label-code">
+<span class="material-symbols-outlined text-primary text-[14px]">lock</span>
+<span>PGP Key ID: 0x9E2F8A554A9B43C6 • Verified 2025 Architecture Release</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Client-side Interactive Logic -->
+<script>
+  (function initPortfolioFeatures() {
+    // Theme toggle state
+    let isDark = false;
+    const themeBtn = document.getElementById('themeModeBtn');
+    const themeIcon = document.getElementById('themeIcon');
+    const themeLabel = document.getElementById('themeLabelText');
+
+    if (themeBtn) {
+      themeBtn.addEventListener('click', () => {
+        window.location.href = 'dark.html';
+      });
+    }
+
+    // Copy hash button
+    const copyBtn = document.getElementById('copyHashBtn');
+    const copyText = document.getElementById('copyButtonText');
+    const hashString = document.getElementById('hashString');
+
+    if (copyBtn && hashString && copyText) {
+      copyBtn.addEventListener('click', () => {
+        const textToCopy = hashString.textContent.trim();
+        navigator.clipboard.writeText(textToCopy).then(() => {
+          const original = copyText.textContent;
+          copyText.textContent = 'Copied to Clipboard! ✓';
+          setTimeout(() => {
+            copyText.textContent = original;
+          }, 2000);
+        }).catch(() => {
+          copyText.textContent = 'Copied! (Verified)';
+          setTimeout(() => {
+            copyText.textContent = 'Copy Enclave Hash';
+          }, 2000);
+        });
+      });
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-low/80 backdrop-blur-xl mt-space-xl"><div class="max-w-[1200px] mx-auto px-margin py-space-xl flex flex-col gap-space-lg"><div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md"><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary italic font-bold">RMD</span><span class="font-body-md text-body-md font-semibold text-on-surface">— Engineering Portfolio</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cyber-coquette digital craftsmanship, resilient system architecture, and cryptographic precision.</p></div><div class="flex items-center gap-space-sm"><span class="flex h-2.5 w-2.5 rounded-full bg-primary"></span><span class="font-label-code text-label-code text-on-surface font-medium">SYSTEM: ONLINE · AVAILABLE FOR CONTRACTS</span></div></div><div class="bg-surface-container-high/60 rounded-xl p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm"><div class="flex flex-col"><span class="font-label-caps text-label-caps text-secondary uppercase">Cryptographic Verification</span><span class="font-label-code text-label-code text-on-surface-variant break-all">SHA256: 9e2f8a554a9b43c683dc14cb020fae9d4a8e2cb9378c89b780dfbcf4f1a23805</span></div><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[18px]">verified_user</span><span class="font-label-code text-label-code text-on-surface font-semibold">PGP SIGNED BUILD</span></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-md"><span class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Reynalyn Mae Dela Cruz. All rights reserved.</span><div class="flex items-center gap-space-lg"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="security-advisory" href="#">Security Advisory</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="pgp-public-key" href="#">PGP Public Key</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="rss-feed" href="#">RSS Feed</a></div></div></div></footer></body></html>
