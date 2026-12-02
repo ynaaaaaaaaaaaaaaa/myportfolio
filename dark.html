@@ -224,6 +224,153 @@
       }
     }
   };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary selection:text-on-primary min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/75 backdrop-blur-xl shadow-[0_8px_32px_rgba(255,133,179,0.12)]"><div class="h-20 max-w-[1200px] mx-auto px-gutter flex items-center justify-between"><a class="group flex items-center gap-space-sm" data-path="about" href="#"><div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shadow-[0_0_16px_rgba(255,133,179,0.3)] group-hover:shadow-[0_0_24px_rgba(255,133,179,0.5)] transition-all"><span class="font-label-md text-label-md text-primary font-bold tracking-tight">RMD</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-tight">Reynalyn Mae</span>  <span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary shadow-[0_0_8px_#80dc82]"></span>QA and System Analyst</span></div></a><nav class="hidden lg:flex items-center gap-space-sm bg-surface-container-low/80 p-space-xs rounded-full backdrop-blur-md" data-active-classes="bg-primary-container text-on-primary-container rounded-full px-space-md py-space-xs font-title-md text-title-md shadow-[0_0_16px_rgba(255,133,179,0.35)]">  <a aria-current="page" class="transition-colors bg-primary-container text-on-primary-container rounded-full px-space-md py-space-xs font-title-md text-title-md shadow-[0_0_16px_rgba(255,133,179,0.35)]" data-path="about" href="#">About</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md" data-path="featured-projects" href="#featured-projects">Featured Projects</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md" data-path="tech-stack-and-security" href="#technical-core">Tech Stack &amp; Security</a><a class="px-space-md py-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-title-md text-title-md" data-path="credentials-and-research" href="#credentials">Credentials &amp; Research</a></nav>    <div class="flex items-center gap-space-md"><a aria-label="Switch to Light Mode" class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:text-primary transition-colors" href="index.html"><span class="material-symbols-outlined text-[18px]">light_mode</span></a><a class="hidden sm:inline-flex items-center justify-center px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md shadow-[0_4px_20px_rgba(255,133,179,0.35)] hover:bg-primary hover:text-on-primary transition-all" data-path="contact" href="#contact">Contact</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full relative overflow-hidden">
+<style>
+  html { scroll-behavior: smooth; }
+  header nav a { position: relative; transition: color .25s ease, background-color .25s ease; }
+  header nav a::after {
+    background: linear-gradient(90deg, #FF85B3, #80DC82);
+    bottom: .1rem;
+    content: "";
+    height: 2px;
+    left: .75rem;
+    position: absolute;
+    right: .75rem;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s ease;
+  }
+  header nav a:hover::after,
+  header nav a:focus-visible::after,
+  header nav a[aria-current="page"]::after { transform: scaleX(1); }
+  header [aria-label^="Switch"] .material-symbols-outlined { transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  header [aria-label^="Switch"]:hover .material-symbols-outlined { transform: rotate(18deg) scale(1.08); }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  button:active, .shimmer-button:active,
+  header a[data-path="contact"]:active,
+  #contact a[href^="mailto:"]:active { transform: scale(.95) !important; }
+  .shimmer-button,
+  header a[data-path="contact"],
+  #contact a[href^="mailto:"] {
+    isolation: isolate;
+    overflow: hidden;
+    position: relative;
+    transition: color .25s ease, background-color .25s ease, box-shadow .35s ease, transform .25s ease;
+  }
+  .shimmer-button::before,
+  header a[data-path="contact"]::before,
+  #contact a[href^="mailto:"]::before {
+    background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.32) 50%, transparent 62%);
+    content: "";
+    inset: -60% -80%;
+    pointer-events: none;
+    position: absolute;
+    transform: translateX(-75%) rotate(8deg);
+    transition: transform .7s ease;
+    z-index: 0;
+  }
+  .shimmer-button > *,
+  header a[data-path="contact"] > *,
+  #contact a[href^="mailto:"] > * { position: relative; z-index: 1; }
+  .shimmer-button:hover::before,
+  header a[data-path="contact"]:hover::before,
+  #contact a[href^="mailto:"]:hover::before { transform: translateX(75%) rotate(8deg); }
+  #featured-projects .grid > .group {
+    transform-style: preserve-3d;
+    transition: transform .42s cubic-bezier(.2,.8,.2,1), box-shadow .42s ease, border-color .3s ease;
+    will-change: transform;
+  }
+  #featured-projects .grid > .group:hover,
+  #featured-projects .grid > .group:focus-within {
+    box-shadow: 0 12px 30px rgba(255,184,210,.4), 0 24px 60px rgba(168,230,207,.25);
+    transform: translateY(-6px) scale(1.015) rotateX(var(--card-tilt-x, 0deg)) rotateY(var(--card-tilt-y, 0deg));
+  }
+  #featured-projects .group button .material-symbols-outlined,
+  #featured-projects .group a > .material-symbols-outlined {
+    transition: transform .3s cubic-bezier(.2,.8,.2,1);
+  }
+  #featured-projects .group:hover button .material-symbols-outlined,
+  #featured-projects .group:hover a > .material-symbols-outlined { transform: translateX(4px) rotate(-18deg); }
+  .status-pulse { isolation: isolate; position: relative; }
+  .status-pulse::after {
+    animation: status-ring 2.2s ease-out infinite;
+    border: 1px solid currentColor;
+    border-radius: inherit;
+    content: "";
+    inset: -3px;
+    pointer-events: none;
+    position: absolute;
+  }
+  .status-beacon { isolation: isolate; position: relative; }
+  .status-beacon::after {
+    animation: status-ring 2.2s ease-out infinite;
+    border: 1px solid #80DC82;
+    border-radius: inherit;
+    content: "";
+    inset: -4px;
+    pointer-events: none;
+    position: absolute;
+  }
+  @keyframes status-ring {
+    0% { opacity: .7; transform: scale(.85); }
+    100% { opacity: 0; transform: scale(1.8); }
+  }
+  #terminalCode > div { border-radius: .2rem; transition: background-color .4s ease, box-shadow .4s ease; }
+  #terminalCode > .terminal-line-active {
+    background-color: rgba(255,133,179,.12);
+    box-shadow: inset 2px 0 #FF85B3;
+  }
+  #terminalCode > div:last-child::after {
+    animation: terminal-caret 1s steps(2, start) infinite;
+    color: #FF85B3;
+    content: " |";
+  }
+  @keyframes terminal-caret { to { opacity: 0; } }
+  #telemetryWaveform path { animation: telemetry-flow 5s linear infinite; stroke-dasharray: 8 8; }
+  #telemetryWaveform circle { animation: beacon-glow 1.8s ease-in-out infinite alternate; }
+  @keyframes telemetry-flow { to { stroke-dashoffset: -64; } }
+  @keyframes beacon-glow { to { opacity: .4; r: 2.5; } }
+  .copy-button #copy-hash-icon { transition: transform .35s ease, color .25s ease; }
+  .copy-button.copy-success { background-color: #80DC82 !important; color: #00390D !important; }
+  .copy-button.copy-error { background-color: #6D3754 !important; color: #FFFFFF !important; }
+  .copy-button.copy-success #copy-hash-icon { transform: rotate(-12deg) scale(1.18); }
+  footer .bg-tertiary { isolation: isolate; position: relative; }
+  footer .bg-tertiary::after {
+    animation: status-ring 2.2s ease-out infinite;
+    border: 1px solid #80DC82;
+    border-radius: inherit;
+    content: "";
+    inset: -4px;
+    pointer-events: none;
+    position: absolute;
+  }
+  .sakura-layer { inset: 0; overflow: hidden; pointer-events: none; position: fixed; z-index: 30; }
+  .sakura-petal {
+    animation: sakura-fall var(--fall-duration) linear var(--fall-delay) infinite;
+    background: linear-gradient(145deg, rgba(255,214,229,.92), rgba(255,133,179,.58));
+    border-radius: 90% 10% 85% 20%;
+    box-shadow: inset 1px 1px 2px rgba(255,255,255,.5);
+    height: 14px;
+    left: var(--fall-left);
+    opacity: 0;
+    position: absolute;
+    top: -5vh;
+    transform-style: preserve-3d;
+    width: 10px;
+    will-change: transform, opacity;
+  }
+  @keyframes sakura-fall {
+    0% { opacity: 0; transform: translate3d(0,-10vh,0) rotateX(0) rotateY(0) rotateZ(0) scale(var(--petal-scale)); }
+    12% { opacity: .76; }
+    50% { transform: translate3d(var(--fall-drift),52vh,0) rotateX(190deg) rotateY(140deg) rotateZ(330deg) scale(var(--petal-scale)); }
+    88% { opacity: .72; }
+    100% { opacity: 0; transform: translate3d(var(--fall-drift-end),112vh,0) rotateX(360deg) rotateY(280deg) rotateZ(720deg) scale(var(--petal-scale)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    .sakura-layer { display: none; }
+  }
+</style>
 <!-- Cyber-Coquette Ambient Glow Orbs -->
 <div class="absolute top-12 left-1/4 w-96 h-96 rounded-full bg-primary-container/10 blur-[130px] pointer-events-none -z-10"></div>
 <div class="absolute top-80 right-10 w-[30rem] h-[30rem] rounded-full bg-primary/10 blur-[150px] pointer-events-none -z-10"></div>
@@ -265,7 +412,7 @@
         </p>
 <!-- Action CTAs -->
 <div class="flex flex-wrap items-center gap-space-md mb-space-xl">
-<a class="inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.4)] hover:bg-primary hover:text-on-primary transition-all duration-300 transform hover:-translate-y-0.5" href="#featured-projects">
+<a class="shimmer-button inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.4)] hover:bg-primary hover:text-on-primary transition-all duration-300 transform hover:-translate-y-0.5" href="#featured-projects">
 <span>Explore Engineering Work</span>
 <span class="material-symbols-outlined text-[20px]">south</span>
 </a>
@@ -311,13 +458,13 @@
 <div class="w-3 h-3 rounded-full bg-tertiary-container shadow-[0_0_8px_#80dc82]"></div>
 <span class="ml-2 font-label-sm text-label-sm text-on-surface-variant">crypto-enclave.ts</span>
 </div>
-<div class="flex items-center gap-space-xs px-2 py-0.5 rounded-full bg-surface-container-lowest text-tertiary font-label-sm text-label-sm">
+<div class="status-pulse flex items-center gap-space-xs px-2 py-0.5 rounded-full bg-surface-container-lowest text-tertiary font-label-sm text-label-sm">
 <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
 <span>TLS_1.3_ENCRYPTED</span>
 </div>
 </div>
 <!-- Interactive Cryptographic Code Preview -->
-<div class="p-space-md font-label-sm text-label-sm text-on-surface leading-relaxed overflow-x-auto bg-surface-container-lowest/80">
+<div class="p-space-md font-label-sm text-label-sm text-on-surface leading-relaxed overflow-x-auto bg-surface-container-lowest/80" id="terminalCode">
 <div class="text-outline-variant">// Applied Cryptography Enclave Pipeline</div>
 <div class="text-outline-variant">// Verified with Ed25519 Signature + HKDF Secret Derivation</div>
 <div class="mt-2"><span class="text-primary font-semibold">export async function</span> <span class="text-secondary">verifyTelemetrySignature</span>(</div>
@@ -504,7 +651,7 @@
 <span>AUDIT_LOG_STREAM</span>
 <span class="text-tertiary">SYNCED</span>
 </div>
-<svg class="w-full h-12 text-primary" fill="none" viewbox="0 0 200 40">
+<svg class="w-full h-12 text-primary" fill="none" id="telemetryWaveform" viewbox="0 0 200 40">
 <path d="M0 30 Q 30 10, 60 25 T 120 15 T 160 28 T 200 8" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
 <circle class="fill-secondary" cx="60" cy="25" r="3"></circle>
 <circle class="fill-tertiary" cx="120" cy="15" r="3"></circle>
@@ -848,7 +995,7 @@
 <span class="material-symbols-outlined text-primary text-[20px]">fingerprint</span>
 <span class="font-label-md text-label-md text-primary font-bold">DIGITAL SIGNATURE ENCLAVE</span>
 </div>
-<span class="w-2.5 h-2.5 rounded-full bg-tertiary shadow-[0_0_8px_#80dc82]"></span>
+<span class="status-beacon w-2.5 h-2.5 rounded-full bg-tertiary shadow-[0_0_8px_#80dc82]"></span>
 </div>
 <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
               Every production artifact deployed in this portfolio is cryptographically signed using an elliptic curve (Ed25519) identity key. Verify provenance below:
@@ -857,7 +1004,7 @@
 <div class="p-space-md rounded-lg bg-surface-container-lowest font-label-sm text-label-sm text-on-surface mb-space-md space-y-2">
 <div class="flex items-center justify-between text-outline-variant text-[10px]">
 <span>PAYLOAD HASH (SHA-256)</span>
-<span class="text-tertiary">VERIFIED_STATE</span>
+<span class="status-pulse rounded-full px-1 text-tertiary">VERIFIED_STATE</span>
 </div>
 <div class="font-mono text-[12px] text-primary break-all select-all leading-tight" id="crypto-hash-val">
                 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
@@ -869,9 +1016,9 @@
 </div>
 <!-- Action Pill: Copy Hash & Check Provenance -->
 <div class="flex items-center gap-space-sm">
-<button class="flex-1 inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-full bg-primary text-on-primary font-title-md text-title-md font-semibold hover:bg-primary-container hover:text-on-primary-container shadow-[0_2px_12px_rgba(255,133,179,0.3)] transition-all" id="copy-hash-btn">
-<span class="material-symbols-outlined text-[18px]">content_copy</span>
-<span id="copy-btn-text">Copy Hash Signature</span>
+<button class="copy-button flex-1 inline-flex items-center justify-center gap-space-xs py-space-sm px-space-md rounded-full bg-primary text-on-primary font-title-md text-title-md font-semibold hover:bg-primary-container hover:text-on-primary-container shadow-[0_2px_12px_rgba(255,133,179,0.3)] transition-all" id="copy-hash-btn">
+<span class="material-symbols-outlined text-[18px]" id="copy-hash-icon">content_copy</span>
+<span aria-live="polite" id="copy-btn-text">Copy Hash Signature</span>
 </button>
 <button class="w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface hover:text-primary flex items-center justify-center transition-colors" title="View GPG Key Manifest">
 <span class="material-symbols-outlined text-[18px]">key</span>
@@ -925,7 +1072,7 @@
       </p>
 <!-- Action Row -->
 <div class="flex flex-wrap items-center justify-center gap-space-md z-10">
-<a class="inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.45)] hover:bg-primary hover:text-on-primary transition-all duration-300" href="mailto:reynalynmae.delacruz@example.com">
+<a class="shimmer-button inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.45)] hover:bg-primary hover:text-on-primary transition-all duration-300" href="mailto:reynalynmae.delacruz@example.com">
 <span class="material-symbols-outlined text-[20px]">mail</span>
 <span>Transmit Message</span>
 </a>
@@ -947,26 +1094,107 @@
     const copyBtn = document.getElementById('copy-hash-btn');
     const hashVal = document.getElementById('crypto-hash-val');
     const copyBtnText = document.getElementById('copy-btn-text');
+    const copyIcon = document.getElementById('copy-hash-icon');
 
-    if (copyBtn && hashVal && copyBtnText) {
+    if (copyBtn && hashVal && copyBtnText && copyIcon) {
+      let feedbackTimeout;
+      const originalText = copyBtnText.innerText;
+
       copyBtn.addEventListener('click', async () => {
+        copyBtn.classList.remove('copy-success', 'copy-error');
+        let copied = false;
         try {
           const textToCopy = hashVal.innerText.trim();
           await navigator.clipboard.writeText(textToCopy);
-          const originalText = copyBtnText.innerText;
-          copyBtnText.innerText = 'SHA-256 Hash Copied!';
-          copyBtn.classList.remove('bg-primary');
-          copyBtn.classList.add('bg-tertiary', 'text-on-tertiary-fixed');
-          setTimeout(() => {
-            copyBtnText.innerText = originalText;
-            copyBtn.classList.remove('bg-tertiary', 'text-on-tertiary-fixed');
-            copyBtn.classList.add('bg-primary');
-          }, 2400);
-        } catch (err) {
-          copyBtnText.innerText = 'Copied to Clipboard';
-          setTimeout(() => { copyBtnText.innerText = 'Copy Hash Signature'; }, 2000);
+          copied = true;
+        } catch (error) {
+          copyBtnText.innerText = 'Copy unavailable';
+          copyIcon.innerText = 'error';
+          copyBtn.classList.add('copy-error');
         }
+
+        if (copied) {
+          copyBtnText.innerText = 'Hash copied!';
+          copyIcon.innerText = 'check_circle';
+          copyBtn.classList.add('copy-success');
+        }
+
+        window.clearTimeout(feedbackTimeout);
+        feedbackTimeout = window.setTimeout(() => {
+          copyBtnText.innerText = originalText;
+          copyIcon.innerText = 'content_copy';
+          copyBtn.classList.remove('copy-success', 'copy-error');
+        }, 2200);
       });
     }
   })();
-</script></main><footer class="w-full bg-surface-container-low mt-space-xl py-space-xl"><div class="max-w-[1200px] mx-auto px-gutter"><div class="h-px w-full bg-surface-container-highest mb-space-lg opacity-40"></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col items-center md:items-start gap-space-xs"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary">Reynalyn Mae Dela Cruz</span><span class="font-label-sm text-label-sm text-tertiary px-space-xs py-0.5 rounded bg-surface-container-high">VERIFIED_KEY</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Full-Stack Architecture &amp; Applied Cryptography Portfolio</p></div><div class="flex items-center gap-space-lg font-label-md text-label-md"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="featured-projects" href="#">REPOSITORIES</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="credentials-and-research" href="#">CURRICULUM_VITAE</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">PGP_KEY</a></div></div><div class="mt-space-lg pt-space-md border-t border-surface-container-highest/20 flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-label-sm text-label-sm gap-space-sm"><div>© 2025 Reynalyn Mae Dela Cruz. Signed with Ed25519.</div><div class="flex items-center gap-space-sm"><span class="w-2 h-2 rounded-full bg-tertiary shadow-[0_0_8px_#80dc82]"></span><span>ALL_SYSTEMS_NOMINAL</span></div></div></div></footer></body></html>
+</script>
+<script>
+  (function initPortfolioMotion() {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!reducedMotion) {
+      const petals = [
+        ['3%', '-13s', '19s', '42px', '-26px', '.68'],
+        ['11%', '-7s', '22s', '-36px', '24px', '.82'],
+        ['19%', '-18s', '17s', '30px', '-38px', '.62'],
+        ['27%', '-3s', '24s', '-44px', '32px', '.74'],
+        ['36%', '-12s', '20s', '38px', '-22px', '.9'],
+        ['45%', '-17s', '16s', '-28px', '40px', '.66'],
+        ['54%', '-5s', '23s', '46px', '-34px', '.78'],
+        ['63%', '-21s', '18s', '-40px', '26px', '.64'],
+        ['72%', '-9s', '25s', '34px', '-42px', '.86'],
+        ['81%', '-15s', '17s', '-32px', '38px', '.7'],
+        ['90%', '-4s', '21s', '44px', '-28px', '.76'],
+        ['97%', '-19s', '19s', '-38px', '30px', '.6']
+      ];
+      const layer = document.createElement('div');
+      layer.className = 'sakura-layer';
+      layer.setAttribute('aria-hidden', 'true');
+
+      petals.forEach(([left, delay, duration, drift, driftEnd, scale]) => {
+        const petal = document.createElement('span');
+        petal.className = 'sakura-petal';
+        petal.style.setProperty('--fall-left', left);
+        petal.style.setProperty('--fall-delay', delay);
+        petal.style.setProperty('--fall-duration', duration);
+        petal.style.setProperty('--fall-drift', drift);
+        petal.style.setProperty('--fall-drift-end', driftEnd);
+        petal.style.setProperty('--petal-scale', scale);
+        layer.appendChild(petal);
+      });
+
+      document.body.appendChild(layer);
+    }
+
+    const terminalLines = Array.from(document.querySelectorAll('#terminalCode > div'));
+    if (!reducedMotion && terminalLines.length > 0) {
+      let activeLine = 0;
+      terminalLines[activeLine].classList.add('terminal-line-active');
+      window.setInterval(() => {
+        if (document.hidden) return;
+        terminalLines[activeLine].classList.remove('terminal-line-active');
+        activeLine = (activeLine + 1) % terminalLines.length;
+        terminalLines[activeLine].classList.add('terminal-line-active');
+      }, 1800);
+    }
+
+    if (!reducedMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const cards = document.querySelectorAll('#featured-projects .grid > .group');
+      cards.forEach((card) => {
+        card.addEventListener('pointermove', (event) => {
+          const bounds = card.getBoundingClientRect();
+          const x = (event.clientX - bounds.left) / bounds.width - .5;
+          const y = (event.clientY - bounds.top) / bounds.height - .5;
+          card.style.setProperty('--card-tilt-x', `${(-y * 2.4).toFixed(2)}deg`);
+          card.style.setProperty('--card-tilt-y', `${(x * 2.4).toFixed(2)}deg`);
+        });
+        card.addEventListener('pointerleave', () => {
+          card.style.removeProperty('--card-tilt-x');
+          card.style.removeProperty('--card-tilt-y');
+        });
+      });
+    }
+  })();
+</script>
+</main><footer class="w-full bg-surface-container-low mt-space-xl py-space-xl"><div class="max-w-[1200px] mx-auto px-gutter"><div class="h-px w-full bg-surface-container-highest mb-space-lg opacity-40"></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col items-center md:items-start gap-space-xs"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary">Reynalyn Mae Dela Cruz</span><span class="font-label-sm text-label-sm text-tertiary px-space-xs py-0.5 rounded bg-surface-container-high">VERIFIED_KEY</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Full-Stack Architecture &amp; Applied Cryptography Portfolio</p></div><div class="flex items-center gap-space-lg font-label-md text-label-md"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="featured-projects" href="#">REPOSITORIES</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="credentials-and-research" href="#">CURRICULUM_VITAE</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="contact" href="#">PGP_KEY</a></div></div><div class="mt-space-lg pt-space-md border-t border-surface-container-highest/20 flex flex-col sm:flex-row items-center justify-between text-on-surface-variant font-label-sm text-label-sm gap-space-sm"><div>© 2025 Reynalyn Mae Dela Cruz. Signed with Ed25519.</div><div class="flex items-center gap-space-sm"><span class="w-2 h-2 rounded-full bg-tertiary shadow-[0_0_8px_#80dc82]"></span><span>ALL_SYSTEMS_NOMINAL</span></div></div></div></footer></body></html>
