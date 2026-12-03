@@ -115,6 +115,14 @@
   #themeModeBtn .material-symbols-outlined { transition: transform .35s cubic-bezier(.2,.8,.2,1); }
   header [aria-label^="Switch"]:hover .material-symbols-outlined,
   #themeModeBtn:hover .material-symbols-outlined { transform: rotate(18deg) scale(1.08); }
+  header a[data-path="about"] > div:first-child {
+    box-shadow: 0 0 16px rgba(255, 184, 210, .42), 0 0 28px rgba(168, 230, 207, .18);
+    transition: box-shadow .3s ease, transform .3s ease;
+  }
+  header a[data-path="about"]:hover > div:first-child,
+  header a[data-path="about"]:focus-visible > div:first-child {
+    box-shadow: 0 0 22px rgba(255, 184, 210, .6), 0 0 36px rgba(168, 230, 207, .28);
+  }
   button, a { -webkit-tap-highlight-color: transparent; }
   button:active, .shimmer-button:active,
   header a[data-path="contact"]:active,
