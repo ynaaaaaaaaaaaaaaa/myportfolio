@@ -1066,7 +1066,7 @@
       </p>
 <!-- Action Row -->
 <div class="flex flex-wrap items-center justify-center gap-space-md z-10">
-<a class="shimmer-button inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.45)] hover:bg-primary hover:text-on-primary transition-all duration-300" href="mailto:delacruz.reynalynmae.garcia@gmail.com">
+<a aria-controls="message-dialog" aria-haspopup="dialog" class="shimmer-button inline-flex items-center gap-space-sm px-space-xl py-space-sm rounded-full bg-primary-container text-on-primary-container font-title-md text-title-md font-bold shadow-[0_4px_24px_rgba(255,133,179,0.45)] hover:bg-primary hover:text-on-primary transition-all duration-300" data-open-message-dialog href="mailto:delacruz.reynalynmae.garcia@gmail.com">
 <span class="material-symbols-outlined text-[20px]">mail</span>
 <span>Transmit Message</span>
 </a>
@@ -1079,6 +1079,32 @@
 <span>LinkedIn Network</span>
 </a>
 </div>
+<dialog aria-describedby="message-dialog-description" aria-labelledby="message-dialog-title" class="message-dialog" data-message-dialog id="message-dialog">
+<h2 id="message-dialog-title">Send a message</h2>
+<p class="message-dialog__description" id="message-dialog-description">Fill this in to open an email draft addressed to Reynalyn.</p>
+<form data-message-form>
+<label class="message-dialog__field" for="message-name">Your name
+<input autocomplete="name" id="message-name" maxlength="80" name="name" required type="text"/>
+</label>
+<label class="message-dialog__field" for="message-email">Your email
+<input autocomplete="email" id="message-email" maxlength="254" name="email" required type="email"/>
+</label>
+<label class="message-dialog__field" for="message-body">Message
+<textarea id="message-body" maxlength="5000" name="message" required rows="5"></textarea>
+</label>
+<div class="message-dialog__actions">
+<button class="message-dialog__button message-dialog__button--primary" type="submit">Open email draft</button>
+<button class="message-dialog__button message-dialog__button--secondary" data-close-message type="button">Cancel</button>
+</div>
+</form>
+</dialog>
+<dialog aria-describedby="message-status-description" aria-labelledby="message-status-title" class="message-dialog message-dialog--status" data-message-status>
+<h2 id="message-status-title">Your email draft is ready</h2>
+<p class="message-dialog__description" id="message-status-description">Your email app should open with your message. Send it there to complete delivery.</p>
+<div class="message-dialog__actions">
+<button class="message-dialog__button message-dialog__button--primary" data-close-status type="button">Close</button>
+</div>
+</dialog>
 </div>
 </section>
 </div>

@@ -58,3 +58,59 @@
     if (window.innerWidth >= 1024) setMenuOpen(false);
   });
 })();
+
+(() => {
+  const trigger = document.querySelector('[data-open-message-dialog]');
+  const dialog = document.querySelector('[data-message-dialog]');
+  const statusDialog = document.querySelector('[data-message-status]');
+  const form = dialog && dialog.querySelector('[data-message-form]');
+
+  if (!trigger || !dialog || !statusDialog || !form || typeof dialog.showModal !== 'function') return;
+
+  let opener = trigger;
+
+  trigger.addEventListener('click', (event) => {
+    event.preventDefault();
+    opener = trigger;
+    dialog.showModal();
+    const nameField = form.querySelector('[name="name"]');
+    if (nameField) nameField.focus();
+  });
+
+  dialog.querySelectorAll('[data-close-message]').forEach((button) => {
+    button.addEventListener('click', () => dialog.close());
+  });
+
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+
+    const formData = new FormData(form);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const recipient = trigger.getAttribute('href').replace(/^mailto:/i, '');
+    const subject = `Portfolio message from ${name}`;
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    const mailto = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    dialog.close();
+    statusDialog.showModal();
+    window.location.href = mailto;
+  });
+
+  const closeStatusButton = statusDialog.querySelector('[data-close-status]');
+  if (closeStatusButton) {
+    closeStatusButton.addEventListener('click', () => statusDialog.close());
+  }
+
+  statusDialog.addEventListener('click', (event) => {
+    if (event.target === statusDialog) statusDialog.close();
+  });
+
+  statusDialog.addEventListener('close', () => opener.focus());
+})();
