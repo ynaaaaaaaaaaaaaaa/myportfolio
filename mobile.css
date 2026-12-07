@@ -5,7 +5,7 @@
   display: none;
 }
 
-@media (max-width: 1023px) {
+@media (max-width: 1199px) {
   html,
   body {
     overflow-x: clip;
@@ -419,6 +419,16 @@ body {
 .text-headline-md {
   font-size: 24px !important;
   line-height: 1.35 !important;
+}
+
+@media (min-width: 1200px) {
+  header nav {
+    flex-shrink: 0;
+  }
+
+  header nav > a {
+    white-space: nowrap;
+  }
 }
 
 header nav a {
