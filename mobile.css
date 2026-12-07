@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
 .mobile-menu-toggle,
 .mobile-nav-contact {
   display: none;
@@ -417,6 +419,36 @@ body {
 .text-headline-md {
   font-size: 24px !important;
   line-height: 1.35 !important;
+}
+
+header nav a {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+}
+
+header nav a:not([aria-current="page"]) {
+  font-weight: 400 !important;
+}
+
+header nav a[aria-current="page"] {
+  font-weight: 600 !important;
+}
+
+header > div:first-child > a[data-path="about"] > div:last-child > span:first-child {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+}
+
+header > div:first-child > a[data-path="about"] > div:last-child > span:last-child {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  letter-spacing: .08em;
+  line-height: 1.5 !important;
+  text-transform: uppercase;
 }
 
 .message-dialog__field {
